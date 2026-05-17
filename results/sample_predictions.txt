@@ -1,0 +1,30 @@
+Message: I am checking if there is any scheduled maintenance today.
+True: neutral | Predicted: neutral
+
+Message: The app experience is smooth and reliable. I appreciate the quick response.
+True: positive | Predicted: positive
+
+Message: Can you confirm whether my ticket has been assigned?
+True: neutral | Predicted: neutral
+
+Message: I have raised multiple tickets but nobody has fixed the problem. My ticket number is 88027.
+True: negative | Predicted: negative
+
+Message: Billing is incorrect and I was charged twice this month.
+True: negative | Predicted: negative
+
+Message: I want to cancel because the service quality is poor and unreliable.
+True: negative | Predicted: negative
+
+Message: The internet speed is slow and customer care is not helping.
+True: negative | Predicted: negative
+
+Message: Can you share the status of my router request?
+True: neutral | Predicted: neutral
+
+Message: The product quality is bad and I regret purchasing it.
+True: negative | Predicted: negative
+
+Message: I have raised multiple tickets but nobody has fixed the problem. My ticket number is 57951.
+True: negative | Predicted: negative
+
